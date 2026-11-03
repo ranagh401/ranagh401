@@ -15,6 +15,8 @@
 
 - 📫 How to reach me: **ranapratham213@gmail.com**
 
+- 🌐 Portfolio: **[prathamrana.vercel.app](https://prathamrana.vercel.app)**
+
 - ⚡ Fun fact: **I built a bot that hunts jobs, tailors my resume, and cold-emails recruiters while I sleep**
 
 <h3 align="left">Connect with me:</h3>
